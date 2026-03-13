@@ -1,0 +1,97 @@
+/* Black & green theme for AV1 - Lista de Tarefas */
+:root{
+  --bg:#000812; /* very dark navy */
+  --panel:#071021; /* dark panel */
+  --accent:#2B6CB0; /* professional blue */
+  --muted:#C7E1FF; /* soft light blue text */
+  --muted-2:#9FBEE6; /* secondary muted */
+  --error:#FF6B6B;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+.container{
+  width:100%;
+  max-width:680px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid rgba(43,108,176,0.06);
+  padding:1.6rem;
+  border-radius:10px;
+}
+h1{
+  margin:0 0 1rem 0;
+  text-align:center;
+  color:var(--accent);
+  font-size:1.6rem;
+}
+body{
+  margin:0;
+  background:linear-gradient(180deg, #000811, var(--bg));
+  color:var(--muted);
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:2rem;
+}
+.container{
+  width:100%;
+  max-width:680px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid rgba(57,255,20,0.06);
+  padding:1.6rem;
+  border-radius:10px;
+}
+h1{
+  margin:0 0 1rem 0;
+  text-align:center;
+  color:var(--accent);
+  font-size:1.6rem;
+}
+form{display:flex;gap:0.6rem;margin-bottom:0.6rem}
+input[type="text"]{
+  flex:1;
+  padding:0.7rem 0.9rem;
+  border-radius:8px;
+  background:#071226;
+  border:1px solid rgba(43,108,176,0.12);
+  color:var(--muted);
+  font-size:1rem;
+}
+button{
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  padding:0.6rem 0.9rem;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+button:active{transform:translateY(1px)}
+.feedback{
+  min-height:1.2rem;
+  margin-bottom:0.6rem;
+  color:var(--error);
+  font-size:0.95rem;
+}
+ul.tarefas{list-style:none;padding:0;margin:0}
+ul.tarefas li{
+  padding:0.65rem 0.8rem;
+  border-radius:6px;
+  margin-bottom:0.45rem;
+  background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));
+  border:1px solid rgba(255,255,255,0.02);
+  color:var(--muted-2);
+}
+/* actions (edit/remove) */
+.actions{display:inline-flex;gap:0.5rem;float:right}
+.actions button{padding:0.35rem 0.6rem;font-size:0.85rem;border-radius:6px}
+.btn-edit{background:transparent;color:var(--accent);border:1px solid rgba(43,108,176,0.12)}
+.btn-remove{background:transparent;color:var(--error);border:1px solid rgba(255,107,107,0.08)}
+.btn-save{background:var(--accent);color:#fff}
+.btn-cancel{background:#0b1220;color:var(--muted);border:1px solid rgba(255,255,255,0.02)}
+.edit-input{flex:1;padding:0.5rem;border-radius:6px;border:1px solid rgba(43,108,176,0.12);background:#071226;color:var(--muted);width:60%}
+.tarefa-text{display:inline-block;max-width:70%}
+@media (max-width:480px){
+  .container{padding:1rem}
+  h1{font-size:1.2rem}
+}
